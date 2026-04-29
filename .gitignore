@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+*/.env
+
+# SQLite database
+db.sqlite3
+
+# Node
+node_modules/
+
+# Build / misc
+dist/
+build/
+
+# Optional (your files)
+*.pdf
+*.png
